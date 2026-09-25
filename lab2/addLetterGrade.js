@@ -9,3 +9,4 @@ function addLetterGrade(data) {
         return { ...student, letter: letter };
     });
 }
+module.exports = addLetterGrade;

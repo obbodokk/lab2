@@ -7,3 +7,4 @@ function filterFailed(data, passScore = 60) {
     }
     return failedStudents;
 }
+module.exports = filterFailed;
