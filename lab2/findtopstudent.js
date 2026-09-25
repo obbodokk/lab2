@@ -1,4 +1,3 @@
-// программист 2
 function findTopStudent(data) {
     if (data.length === 0) return null;
     let topStudent = data[0];
@@ -9,3 +8,4 @@ function findTopStudent(data) {
     }
     return topStudent.name;
 }
+module.exports = findTopStudent;
